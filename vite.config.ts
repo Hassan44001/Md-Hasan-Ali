@@ -6,9 +6,28 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Relative base ensures built assets resolve on root domains,
+    // GitHub Pages subpaths (https://user.github.io/repo/), and local paths.
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
+      // Strips the raw-browser / raw-GitHub standalone fallback loader when Vite
+      // is serving or building the app so dev and dist stay pure Vite outputs.
+      {
+        name: 'strip-standalone-fallback',
+        transformIndexHtml(html: string): string {
+          return html
+            .replace(
+              /\s*<script[^>]*data-standalone-fallback[^>]*>[\s\S]*?<\/script>/g,
+              '',
+            )
+            .replace(
+              /\s*<link[^>]*data-standalone-fallback[^>]*\/?>/g,
+              '',
+            );
+        },
+      },
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.

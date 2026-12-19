@@ -1,3 +1,11 @@
+import studioPortraitImg from '../assets/images/hassan_studio_portrait_1796118252452.jpg';
+import galleryPortraitImg from '../assets/images/hassan_gallery_portrait_1796118252376.jpg';
+import fieldPortraitImg from '../assets/images/hassan_field_portrait_1796118252413.jpg';
+import brutalistPavilionImg from '../assets/images/work_brutalist_pavilion_1796118023255.jpg';
+import tactileAudioImg from '../assets/images/work_tactile_audio_1796118024239.jpg';
+import monographEditorialImg from '../assets/images/work_monograph_editorial_1796118024776.jpg';
+import tokyoRainStudyImg from '../assets/images/work_tokyo_rain_study_1796118025211.jpg';
+
 export type WorkCategory = 'All Works' | 'Digital Systems' | 'Editorial' | 'Photography';
 
 export interface ProjectWork {
@@ -50,19 +58,19 @@ export const HERO_PORTRAITS: HeroPortraitOption[] = [
   {
     id: 'studio',
     label: 'Studio Desk',
-    src: '/src/assets/images/hassan_studio_portrait_1796118252452.jpg',
+    src: studioPortraitImg,
     alt: 'Hassan seated at a warm oak architectural studio desk surrounded by monographs and a black rangefinder camera',
   },
   {
     id: 'gallery',
     label: 'Concrete Gallery',
-    src: '/src/assets/images/hassan_gallery_portrait_1796118252376.jpg',
+    src: galleryPortraitImg,
     alt: 'Hassan standing beside a smooth cast concrete gallery wall in soft natural sidelight',
   },
   {
     id: 'field',
     label: 'Twilight Terrace',
-    src: '/src/assets/images/hassan_field_portrait_1796118252413.jpg',
+    src: fieldPortraitImg,
     alt: 'Hassan holding a black 35mm rangefinder camera on a stone terrace at twilight',
   },
 ];
@@ -87,7 +95,7 @@ export const PROJECTS: ProjectWork[] = [
     client: 'Setouchi Architecture Trust',
     location: 'Naoshima, Japan',
     featuredSpan: 'wide',
-    imageUrl: '/src/assets/images/work_brutalist_pavilion_1796118023255.jpg',
+    imageUrl: brutalistPavilionImg,
     imageAlt: 'Cast concrete coastal architectural pavilion illuminated softly at dusk overlooking calm water',
     summary:
       'A unified spatial identity and web archive built for a cliffside gallery pavilion, translating raw board-formed concrete proportions into responsive editorial typography and ambient exhibition guides.',
@@ -112,7 +120,7 @@ export const PROJECTS: ProjectWork[] = [
     client: 'Audiometric Acoustics',
     location: 'Berlin, Germany',
     featuredSpan: 'standard',
-    imageUrl: '/src/assets/images/work_tactile_audio_1796118024239.jpg',
+    imageUrl: tactileAudioImg,
     imageAlt: 'Brushed aluminum and matte charcoal minimalist desktop acoustic synthesizer on pale limestone',
     summary:
       'Hardware-software alignment for a machined aluminum desktop synthesizer, uniting rotary encoder detents, OLED waveform micro-typography, and a zero-latency desktop patch librarian.',
@@ -137,7 +145,7 @@ export const PROJECTS: ProjectWork[] = [
     client: 'Zurich Architectural Press',
     location: 'Zurich, Switzerland',
     featuredSpan: 'standard',
-    imageUrl: '/src/assets/images/work_monograph_editorial_1796118024776.jpg',
+    imageUrl: monographEditorialImg,
     imageAlt: 'Open linen-bound architectural monograph resting on pale travertine under crisp window shadows',
     summary:
       'Editorial direction, baseline grid architecture, and archival plate sequencing for a hardcover volume examining timber and cast-stone alpine dwellings.',
@@ -162,7 +170,7 @@ export const PROJECTS: ProjectWork[] = [
     client: 'Independent Commission',
     location: 'Tokyo, Japan',
     featuredSpan: 'standard',
-    imageUrl: '/src/assets/images/work_tokyo_rain_study_1796118025211.jpg',
+    imageUrl: tokyoRainStudyImg,
     imageAlt: 'Rain-slicked concrete Tokyo alleyway at twilight illuminated by warm paper lantern light',
     summary:
       'An ongoing nocturnal photographic study capturing wet concrete reflections, quiet pedestrian silhouettes, and warm storefront thresholds across residential Tokyo wards.',

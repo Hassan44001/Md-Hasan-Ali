@@ -15,9 +15,18 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
+    <link data-standalone-fallback rel="stylesheet" href="./standalone/portfolio.css" />
   </head>
   <body class="bg-[#FAFAFA] text-[#111113] antialiased selection:bg-[#2563EB]/15 selection:text-[#111113]">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:640px;margin:64px auto;padding:24px;font-family:system-ui,sans-serif;color:#111113">
+        <h1>Hassan — Creative Direction &amp; Digital Architecture</h1>
+        <p>Please enable JavaScript to view the interactive portfolio.</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- Fallback bundle runs only when opened directly in a browser (file://) or served raw without Vite (e.g. GitHub Pages root). Vite strips this tag in dev and build. -->
+    <script data-standalone-fallback defer src="./standalone/portfolio.js"></script>
   </body>
 </html>
